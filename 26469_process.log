@@ -1,0 +1,42 @@
+[2026-04-02 开始处理项目]
+
+[步骤1: 获取项目]
+✅ 项目fork成功
+- 原仓库: dioptx/mcp-atom-of-thoughts
+- Fork仓库: https://github.com/iflow-mcp/dioptx-mcp-atom-of-thoughts
+- 本地路径: /app/auto-mcp-upload/data/26469
+
+[步骤2: 阅读代码]
+✅ 项目类型判断：
+- 不是SKILL项目
+- 是MCP服务端项目（使用@modelcontextprotocol/sdk，支持stdio协议）
+- 项目未过期
+
+✅ 语言类型识别：
+- 项目语言：nodejs
+- 保存到language.json
+
+✅ 合规性检查：
+- 项目内容合规，符合npm政策
+
+✅ 项目信息：
+- 包名：@iflow-mcp/dioptx-mcp-atom-of-thoughts
+- 版本：2.1.0
+- 主要功能：结构化推理，将问题分解为原子单元并跟踪置信度
+- 传输协议：stdio
+- 工具数量：6个（AoT、AoT-light、atomcommands、export_graph、generate_visualization、check_approval）
+
+[步骤3: 本地测试]
+✅ 修改package.json：
+- 包名改为：@iflow-mcp/dioptx-mcp-atom-of-thoughts
+- bin key改为：iflow-mcp_dioptx-mcp-atom-of-thoughts
+
+✅ 构建项目：
+- npm install 成功
+- npm run build 成功
+
+✅ 本地测试：
+- 测试命令：python3 /app/auto-mcp-upload/scripts/mcp_local_tester.py --command node --args "data/26469/build/index.js"
+- 测试结果：成功
+- 获取工具数：4个（AoT-light、AoT、atomcommands、export_graph）
+- 备注：默认配置下不包含可视化和审批工具
